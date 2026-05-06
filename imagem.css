@@ -1,0 +1,36 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+header{
+    background: linear-gradient(135deg, rgb(159, 213, 213),#9196f4, #d169d8, #e7138f, #9667dd);
+
+    border-bottom: #fff solid 1.5px;
+}
+h1{
+    font-size: 3.0rem;
+}
+a{
+    color: rgb(34, 8, 35);
+}
+
+.hero{
+    background: linear-gradient(135deg, #9196f4, #d169d8, #e7138f, #9667dd);
+    
+}
+
+.hero h2{
+    font-size: 2.5rem;
+    /* Tamanho grande para o título */
+}
+
+a{
+    background-color: aqua;
+    background: #324392;
+
+}
+.carousel-inner .carousel-item{
+    text-align: center;
+
+}
